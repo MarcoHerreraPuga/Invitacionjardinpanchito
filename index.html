@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Innova 2026 · Jardín de Niños</title>
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="envelope-active">
+    <!-- Estrellas brillantes en movimiento por toda la pantalla -->
+    <div class="screen-stars screen-stars-bg" id="screenStarsBg" aria-hidden="true"></div>
+    <div class="screen-stars screen-stars-fg" id="screenStarsFg" aria-hidden="true"></div>
+
+    <!-- Pantalla inicial con sobre interactivo -->
+    <div class="envelope-overlay" id="envelopeOverlay">
+        <div class="envelope-bg-stars" aria-hidden="true">
+            <span class="bg-star bs1">★</span>
+            <span class="bg-star bs2">✦</span>
+            <span class="bg-star bs3">★</span>
+            <span class="bg-star bs4">☁</span>
+            <span class="bg-star bs5">★</span>
+            <span class="bg-star bs6">✦</span>
+            <span class="bg-star bs7">☁</span>
+            <span class="bg-star bs8">★</span>
+        </div>
+
+        <div class="envelope-stage">
+            <button type="button" class="envelope-wrapper" id="envelopeBtn" aria-label="Abrir invitación a nuestra graduación Jardín de prueba">
+                <div class="envelope-confetti" aria-hidden="true">
+                    <span class="conf c1">★</span>
+                    <span class="conf c2">●</span>
+                    <span class="conf c3">★</span>
+                    <span class="conf c4">▲</span>
+                    <span class="conf c5">★</span>
+                    <span class="conf c6">●</span>
+                    <span class="conf c7">✦</span>
+                    <span class="conf c8">★</span>
+                </div>
+
+                <div class="envelope">
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-letter">
+                        <div class="letter-stars">★ ✦ ★</div>
+                        <div class="letter-preview">¡Estás invitado!</div>
+                    </div>
+
+                    <div class="envelope-pocket">
+                        <div class="envelope-fold-left"></div>
+                        <div class="envelope-fold-right"></div>
+                        <div class="envelope-fold-bottom"></div>
+                    </div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal" aria-hidden="true">
+                        <span>★</span>
+                    </div>
+
+                    <div class="envelope-label">
+                        <span class="envelope-subtitle">Invitación a nuestra graduación</span>
+                        <span class="envelope-school">"Jardín de prueba"</span>
+                    </div>
+                </div>
+            </button>
+
+            <p class="envelope-hint" id="envelopeHint">
+                <i class="fas fa-envelope-open-text" aria-hidden="true"></i> Toca el sobre para abrir tu invitación
+            </p>
+        </div>
+    </div>
+
+    <div class="invitation-shell">
+    <div class="invitation" id="invitationCard">
+        <div class="star-bg" aria-hidden="true"></div>
+        <div class="bunting-decor" aria-hidden="true">
+            <svg viewBox="0 0 600 54" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,8 Q150,36 300,12 T600,8" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 5"/>
+                <polygon points="35,14 65,18 46,42" fill="#ff758f"/>
+                <polygon points="95,21 125,24 106,48" fill="#4ea8de"/>
+                <polygon points="155,24 185,24 170,49" fill="#ffd166"/>
+                <polygon points="215,21 245,19 232,45" fill="#52b788"/>
+                <polygon points="275,16 305,13 292,39" fill="#a78bfa"/>
+                <polygon points="335,11 365,10 350,36" fill="#ff758f"/>
+                <polygon points="395,10 425,12 409,37" fill="#4ea8de"/>
+                <polygon points="455,13 485,15 468,40" fill="#ffd166"/>
+                <polygon points="515,14 545,12 531,38" fill="#52b788"/>
+            </svg>
+        </div>
+
+        <div class="floating-stars" aria-hidden="true">
+            <span class="deco-star s1">★</span>
+            <span class="deco-star s2">✦</span>
+            <span class="deco-star s3">★</span>
+            <span class="deco-star s4">☁</span>
+            <span class="deco-star s5">★</span>
+            <span class="deco-star s6">✦</span>
+        </div>
+
+        <!-- Encabezado -->
+        <div class="main-title">
+            <div class="line1" contenteditable="false">Una celebración para</div>
+            <div class="line2 script" contenteditable="false">Nuestras estrellas</div>
+            <div class="line3" contenteditable="false">INNOVA 2026</div>
+        </div>
+
+        <!-- Descripción -->
+        <div class="description">
+            <p contenteditable="false">Hay historias que merecen ser recordadas para siempre. Hoy celebramos el cierre de una etapa llena de aprendizajes, amistades, aventuras y recuerdos que permanecerán en nuestros corazones.</p>
+            <p contenteditable="false">Con enorme orgullo y alegría, los invitamos a compartir una celebración muy especial, donde nuestros estudiantes serán los verdaderos protagonistas de una historia inolvidable.</p>
+            <p><span class="script description-script" contenteditable="false">Una ceremonia de estrellas, un recuerdo para toda la vida</span></p>
+        </div>
+
+        <!-- Fecha y hora -->
+        <div class="datetime-row">
+            <div class="date-box">
+                <div class="day-name" contenteditable="false">SÁBADO</div>
+                <div class="day-number" contenteditable="false">12</div>
+                <div class="month-year" contenteditable="false">DIC 2026</div>
+            </div>
+            <div class="time-box">
+                <div class="time" contenteditable="false">09:30 A.M.</div>
+                <div class="time-label" contenteditable="false">Recepción</div>
+            </div>
+        </div>
+
+        <!-- Ubicación y dress code -->
+        <div class="location-dresscode">
+            <div class="info-card">
+                <h4>Lugar</h4>
+                <p contenteditable="false"><span class="highlight">Finca Madero Perú</span><br>Centro de convenciones y eventos<br>Calle Real 2315 - Chilca</p>
+            </div>
+            <div class="info-card">
+                <h4>Dress code</h4>
+                <p contenteditable="false"><span class="highlight">Formal</span></p>
+            </div>
+        </div>
+
+        <!-- Cuenta regresiva -->
+        <div class="countdown-section">
+            <h3>Cuenta regresiva</h3>
+            <div class="countdown-container" id="countdown">
+                <div class="countdown-item">
+                    <div class="number" id="days">00</div>
+                    <div class="label">Días</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="number" id="hours">00</div>
+                    <div class="label">Horas</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="number" id="minutes">00</div>
+                    <div class="label">Minutos</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="number" id="seconds">00</div>
+                    <div class="label">Segundos</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lista de estudiantes -->
+        <div class="students-section">
+            <h3 contenteditable="false">Nuestras estrellas</h3>
+            <div class="students-grid" id="studentsList">
+                <div class="student-name" contenteditable="false">ARAMBURU LUNA, Gennaro Mario</div>
+                <div class="student-name" contenteditable="false">ARAUJO VILLAR, Fátima Mirella</div>
+                <div class="student-name" contenteditable="false">ARROYO ARROYO, Luana Fernanda Irene</div>
+                <div class="student-name" contenteditable="false">AUCASI TRUJILLO, Ariana Nicoll</div>
+                <div class="student-name" contenteditable="false">AVILA JULCARIMA, Zirel Ivanna</div>
+                <div class="student-name" contenteditable="false">BERAÚN RAMIREZ, Valeria Emily</div>
+                <div class="student-name" contenteditable="false">BERROCAL GARCIA, Thiago Emilio</div>
+                <div class="student-name" contenteditable="false">CHUQUIVILCA CERVANTES, Alexia Yamila</div>
+                <div class="student-name" contenteditable="false">CUEVA SOTO, Brianna Zamira</div>
+                <div class="student-name" contenteditable="false">CURASMA CASAS, Adriana Valentina</div>
+                <div class="student-name" contenteditable="false">DE LA CRUZ CHUCO, Luanna</div>
+                <div class="student-name" contenteditable="false">DÍAZ HURTADO, Diego Joseph</div>
+                <div class="student-name" contenteditable="false">EGAS RAMOS, Camila Valeska</div>
+                <div class="student-name" contenteditable="false">ESTEBAN MILLÁN, Saely Alisson</div>
+                <div class="student-name" contenteditable="false">FERNÁNDEZ GARAY, Luciana Mia</div>
+                <div class="student-name" contenteditable="false">GOMEZ ESPINOZA, Iker Richer</div>
+                <div class="student-name" contenteditable="false">HUACHOS VILA, Alvaro Joaquin</div>
+                <div class="student-name" contenteditable="false">LÓPEZ DÁVILA, Dánica Alejandra</div>
+                <div class="student-name" contenteditable="false">MANRIQUE CERVANTES, Andrea</div>
+                <div class="student-name" contenteditable="false">MANZANARES HILARIO, Valery</div>
+                <div class="student-name" contenteditable="false">MEXICANO SIFUENTES, Oscar</div>
+                <div class="student-name" contenteditable="false">MILLÁN QUISPE, Iker Leonardo</div>
+                <div class="student-name" contenteditable="false">MORALES BORJAS, Ricardo André</div>
+                <div class="student-name" contenteditable="false">ORELLANA DE LA CALLE, Miguel Tadeo</div>
+                <div class="student-name" contenteditable="false">PALLARCO ESCALANTE, lan Gabriel</div>
+                <div class="student-name" contenteditable="false">PALOMINO HUERTA, Benjamín Antonio</div>
+                <div class="student-name" contenteditable="false">PRADO TOVAR, Fabiana</div>
+                <div class="student-name" contenteditable="false">PRIETO LAVADO, Carlos Joaquín André</div>
+                <div class="student-name" contenteditable="false">QUIJADA CARO, Gianpiero Gabriel</div>
+                <div class="student-name" contenteditable="false">QUIJADA CASO, Arturo</div>
+                <div class="student-name" contenteditable="false">QUISPE ROSADO, Thais Franchesca</div>
+                <div class="student-name" contenteditable="false">QUISPE YAURI, James Abiel Jr.</div>
+                <div class="student-name" contenteditable="false">RAMIREZ FERNÁNDEZ, Adrian Estéfano</div>
+                <div class="student-name" contenteditable="false">RAMOS GAMARRA, Claudia Vania</div>
+                <div class="student-name" contenteditable="false">SÁNCHEZ MAYTA, Maricielo Dirse</div>
+                <div class="student-name" contenteditable="false">SERAZO PERALTA, Ernesto Luis</div>
+                <div class="student-name" contenteditable="false">SERAZO PERALTA, Rodrigo Luis</div>
+                <div class="student-name" contenteditable="false">SERVA MELGAR, Alessandro</div>
+                <div class="student-name" contenteditable="false">SOTO BALTAZAR, Kalya Mía Celestina</div>
+                <div class="student-name" contenteditable="false">VARGAS WINCHEZ, Khamy Lhuana</div>
+                <div class="student-name" contenteditable="false">VELASQUEZ RAMOS, Zoe Briana</div>
+                <div class="student-name" contenteditable="false">VIA Y RADA VIVANCO, Adriana Sofía</div>
+            </div>
+        </div>
+
+        <!-- Promo -->
+        <div class="promo-section">
+            <div class="promo-label" contenteditable="false">PROMO</div>
+            <div class="promo-name" contenteditable="false">6° GRADO PRIMARIA</div>
+        </div>
+
+        <!-- Itinerario en forma de árbol -->
+        <div class="itinerary-section" id="itinerarySection">
+            <div class="tree-canopy">
+                <div class="canopy-puffs" aria-hidden="true">
+                    <span class="puff p1"></span>
+                    <span class="puff p2"></span>
+                    <span class="puff p3"></span>
+                    <span class="puff p4"></span>
+                    <span class="puff p5"></span>
+                    <span class="canopy-flower f1">✿</span>
+                    <span class="canopy-flower f2">★</span>
+                    <span class="canopy-flower f3">✿</span>
+                    <span class="canopy-flower f4">★</span>
+                </div>
+                <div class="tree-title-sign">
+                    <h3 contenteditable="false">Itinerario</h3>
+                </div>
+                <p class="tree-hint" id="treeHint">
+                    <i class="fas fa-mouse-pointer" aria-hidden="true"></i> Pasa el cursor por el árbol para colocar las horas
+                </p>
+            </div>
+
+            <div class="tree-itinerary" id="treeItinerary">
+                <div class="tree-trunk" aria-hidden="true">
+                    <span class="bark-line b1"></span>
+                    <span class="bark-line b2"></span>
+                    <span class="bark-line b3"></span>
+                    <span class="bark-line b4"></span>
+                </div>
+
+                <div class="itinerary-grid">
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">09:30 a.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Recepción de invitados</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">10:30 a.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Inicio de ceremonia</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">11:30 a.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Brindis</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">12:00 p.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Baile de la promoción</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">12:30 p.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Almuerzo</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">03:30 p.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Apertura de gincanas</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">05:00 p.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Apertura de zona de piqueos</div>
+                    </div>
+                    <div class="itinerary-item">
+                        <div class="time-slot">
+                            <span class="time-placeholder" aria-hidden="true"><i class="far fa-clock"></i> --:--</span>
+                            <div class="time" contenteditable="false">05:00 p.m.</div>
+                        </div>
+                        <div class="activity" contenteditable="false">Grupo musical</div>
+                    </div>
+                </div>
+
+                <div class="tree-grass" aria-hidden="true">
+                    <span class="tree-roots"></span>
+                    <span class="grass-flower gf1">✿</span>
+                    <span class="grass-flower gf2">✿</span>
+                    <span class="grass-flower gf3">✿</span>
+                    <span class="grass-flower gf4">✿</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensaje final -->
+        <div class="closing-message">
+            <p contenteditable="false">Cerramos un capítulo lleno de aprendizajes, amistades y momentos inolvidables.</p>
+            <p contenteditable="false">Nos llevamos los recuerdos y la ilusión de todo lo que está por venir.</p>
+            <p><span class="script closing-script" contenteditable="false">El comienzo de nuevos sueños</span></p>
+            <p class="closing-cta" contenteditable="false">¡Te esperamos!</p>
+        </div>
+    </div>
+    </div>
+
+    <!-- Botón para activar/desactivar edición -->
+    <button type="button" class="edit-toggle" id="editToggle">
+        <i class="fas fa-pen"></i> <span>Editar</span>
+    </button>
+
+    <!-- JS propio -->
+    <script src="script.js"></script>
+</body>
+</html>
