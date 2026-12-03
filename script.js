@@ -90,11 +90,50 @@
         dynamicSections.forEach(section => observer.observe(section));
     }
 
-    // ---------- APERTURA DEL SOBRE INICIAL ----------
+    // ---------- MÚSICA DE FONDO Y APERTURA DEL SOBRE ----------
+    const bgMusic = document.getElementById('bgMusic');
+    const musicToggle = document.getElementById('musicToggle');
     const envelopeOverlay = document.getElementById('envelopeOverlay');
     const envelopeBtn = document.getElementById('envelopeBtn');
     const envelopeHint = document.getElementById('envelopeHint');
     let isOpening = false;
+
+    function updateMusicUI(isPlaying) {
+        if (!musicToggle) return;
+        musicToggle.classList.toggle('playing', isPlaying);
+        musicToggle.classList.toggle('muted', !isPlaying);
+        musicToggle.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+        musicToggle.setAttribute('aria-label', isPlaying ? 'Pausar música' : 'Reproducir música');
+        musicToggle.innerHTML = isPlaying
+            ? '<i class="fas fa-music" aria-hidden="true"></i> <span>Música</span>'
+            : '<i class="fas fa-volume-mute" aria-hidden="true"></i> <span>Silencio</span>';
+    }
+
+    function startMusic() {
+        if (!bgMusic) return;
+        bgMusic.currentTime = 0;
+        const playPromise = bgMusic.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+            playPromise
+                .then(() => updateMusicUI(true))
+                .catch(() => updateMusicUI(false));
+        } else {
+            updateMusicUI(!bgMusic.paused);
+        }
+    }
+
+    if (musicToggle && bgMusic) {
+        musicToggle.addEventListener('click', function() {
+            if (bgMusic.paused) {
+                bgMusic.play()
+                    .then(() => updateMusicUI(true))
+                    .catch(() => updateMusicUI(false));
+            } else {
+                bgMusic.pause();
+                updateMusicUI(false);
+            }
+        });
+    }
 
     function revealInvitation() {
         document.body.classList.remove('envelope-active');
@@ -110,6 +149,8 @@
         envelopeBtn.addEventListener('click', function() {
             if (isOpening) return;
             isOpening = true;
+
+            startMusic();
 
             envelopeBtn.classList.add('opening');
             if (envelopeHint) {
@@ -127,8 +168,8 @@
     }
 
     // ---------- CUENTA REGRESIVA ----------
-    // Fecha objetivo: 12 de diciembre de 2026, 09:30 a.m. (hora local)
-    const targetDate = new Date(2026, 11, 12, 9, 30, 0).getTime();
+    // Fecha objetivo: 17 de diciembre de 2026, 10:00 a.m. (hora local)
+    const targetDate = new Date(2026, 11, 17, 10, 0, 0).getTime();
 
     const daysEl = document.getElementById('days');
     const hoursEl = document.getElementById('hours');
@@ -188,28 +229,4 @@
         itinerarySection.addEventListener('click', placeItineraryHours);
         itinerarySection.addEventListener('touchstart', placeItineraryHours, { passive: true });
     }
-
-    // ---------- MODO EDICIÓN ----------
-    const editToggle = document.getElementById('editToggle');
-    const invitationCard = document.getElementById('invitationCard');
-    const editableElements = invitationCard.querySelectorAll('[contenteditable]');
-    let isEditing = false;
-
-    function toggleEditMode() {
-        isEditing = !isEditing;
-        if (isEditing) {
-            revealAllDynamicSections();
-            placeItineraryHours();
-        }
-        editableElements.forEach(el => {
-            el.setAttribute('contenteditable', isEditing ? 'true' : 'false');
-        });
-        invitationCard.classList.toggle('editing', isEditing);
-        editToggle.classList.toggle('active', isEditing);
-        editToggle.innerHTML = isEditing
-            ? '<i class="fas fa-check"></i> <span>Listo</span>'
-            : '<i class="fas fa-pen"></i> <span>Editar</span>';
-    }
-
-    editToggle.addEventListener('click', toggleEditMode);
 })();
