@@ -1277,6 +1277,12 @@ h1, h2, h3, h4 {
 .tree-itinerary.hours-placed .itinerary-item:nth-child(6) .time { transition-delay: 0.49s; }
 .tree-itinerary.hours-placed .itinerary-item:nth-child(7) .time { transition-delay: 0.58s; }
 .tree-itinerary.hours-placed .itinerary-item:nth-child(8) .time { transition-delay: 0.67s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(9) .time { transition-delay: 0.76s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(10) .time { transition-delay: 0.85s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(11) .time { transition-delay: 0.94s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(12) .time { transition-delay: 1.03s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(13) .time { transition-delay: 1.12s; }
+.tree-itinerary.hours-placed .itinerary-item:nth-child(14) .time { transition-delay: 1.21s; }
 
 .itinerary-item .activity {
     font-size: 0.98rem;
@@ -1612,6 +1618,12 @@ body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(5) 
 body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(6) { animation-delay: 0.54s; }
 body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(7) { animation-delay: 0.62s; }
 body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(8) { animation-delay: 0.70s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(9) { animation-delay: 0.78s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(10) { animation-delay: 0.86s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(11) { animation-delay: 0.94s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(12) { animation-delay: 1.02s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(13) { animation-delay: 1.10s; }
+body.invitation-visible .itinerary-section.in-view .itinerary-item:nth-child(14) { animation-delay: 1.18s; }
 
 body.invitation-visible .closing-message.in-view {
     opacity: 1;
